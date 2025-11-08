@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Mooli&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+    font-family: "Mooli", sans-serif;
+}
